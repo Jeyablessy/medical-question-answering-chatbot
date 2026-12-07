@@ -1,0 +1,63 @@
+category,question,answer
+departments,What departments are available?,"We offer General Medicine, Pediatrics, Orthopedics, Cardiology, Gynecology, Dermatology, ENT and Ophthalmology."
+departments,Which specialties does your hospital have?,"We offer General Medicine, Pediatrics, Orthopedics, Cardiology, Gynecology, Dermatology, ENT and Ophthalmology."
+departments,Tell me about the available departments.,"We offer General Medicine, Pediatrics, Orthopedics, Cardiology, Gynecology, Dermatology, ENT and Ophthalmology."
+departments,What medical services do you provide?,"We offer General Medicine, Pediatrics, Orthopedics, Cardiology, Gynecology, Dermatology, ENT and Ophthalmology."
+departments,Do you have a cardiologist?,"Yes, Cardiology is available. Please book an appointment with the cardiology department."
+departments,Is a children's doctor available?,"Yes, Pediatrics is available for infants, children and teenagers."
+departments,Do you treat bone and joint problems?,"Yes, the Orthopedics department handles bone, joint and fracture care."
+appointment,How can I book an appointment?,"You can book an appointment by calling the reception, visiting the registration counter or using the hospital's online booking option."
+appointment,How do I take a doctor appointment?,"You can book an appointment by calling the reception, visiting the registration counter or using the hospital's online booking option."
+appointment,Can I book an appointment online?,"You can book an appointment by calling the reception, visiting the registration counter or using the hospital's online booking option."
+appointment,Can I reschedule my appointment?,Please contact the reception with your appointment details to reschedule.
+appointment,How do I cancel my appointment?,Please call the reception or use the online portal to cancel. Early notice is appreciated.
+appointment,Do you accept walk-in patients?,"Walk-in patients are accepted for general consultation, but booked appointments are seen first."
+doctor_availability,Which doctors are available today?,Doctor availability varies by department and day. Please confirm the current schedule with the reception.
+doctor_availability,When can I meet a specialist?,Specialist consultation timings differ for each doctor. Please contact the reception for the latest schedule.
+doctor_availability,Is the doctor available now?,Please call the reception to check whether a particular doctor is available today.
+timing,What are the OPD timings?,Please contact the hospital reception for the current outpatient (OPD) timings.
+timing,What are the hospital working hours?,OPD hours may vary by department. Please confirm the current timetable with the reception.
+timing,Is the emergency department open 24 hours?,"Emergency services are available 24 hours a day, 7 days a week."
+emergency,What should I do in an emergency?,"Please call the hospital emergency number or visit the emergency department immediately. For life-threatening situations, call your local ambulance service."
+emergency,Do you have emergency services?,"Yes, a 24/7 emergency department is available for urgent medical care."
+emergency,How do I get an ambulance?,Please contact the emergency helpline or reception to request ambulance support. Replace this sample answer with your hospital's official ambulance number.
+fees,What is the consultation fee?,Consultation fees depend on the doctor and department. Please contact the billing counter for the latest fee list.
+fees,How much do tests cost?,Charges vary by test and procedure. Please check with the billing department for current rates.
+fees,What are the room charges?,Room charges depend on the room type. Please contact the admission desk for the latest tariff.
+insurance,Do you accept health insurance?,We work with several insurance providers. Please contact the insurance desk to confirm whether your policy is accepted.
+insurance,Is cashless treatment available?,Cashless treatment may be available for supported insurers. Please confirm with the insurance desk before admission.
+insurance,What documents are needed for insurance claims?,"Please carry your insurance card, ID proof and policy documents when visiting the hospital."
+lab_tests,What lab tests are available?,"Common tests such as blood tests, urine tests, X-ray, ECG and ultrasound are available. Please contact the lab for the full list."
+lab_tests,When will my test report be ready?,Report timing depends on the test. Please check with the lab counter for the expected delivery time.
+lab_tests,Do I need to fast before a blood test?,Some tests need fasting. Please confirm the preparation instructions with the lab before your visit.
+reports,How can I collect my reports?,You can collect your reports from the reports counter with your patient ID or receipt. Online access may also be available.
+reports,Can I get a copy of my medical records?,Please contact the medical records department to request a copy of your medical records.
+reports,How do I get a medical certificate?,Please visit the medical records department with a valid ID to request a medical certificate.
+pharmacy,Do you have a pharmacy?,"Yes, an in-house pharmacy is available for prescribed medicines. Please confirm its timings with the reception."
+pharmacy,Is this medicine available?,Please contact the pharmacy counter to check stock for a particular medicine.
+pharmacy,Can I buy medicines without a prescription?,Please consult a doctor before taking any medicine. The pharmacy dispenses medicines against a valid prescription.
+admission,How can I get admitted?,Admission is advised by the treating doctor. Please complete the admission formalities at the admission desk with the required documents.
+admission,What documents are required for admission?,"Commonly required documents include ID proof, doctor's admission note, insurance details if applicable and previous medical records."
+admission,What are the visiting hours?,Visiting hours and rules vary by ward. Please confirm them with the nursing station.
+vaccination,Do you provide vaccinations?,Vaccination services are available. Please contact the pediatrics or vaccination desk for the current schedule.
+vaccination,Is the flu vaccine available?,Please contact the vaccination desk to confirm availability of a particular vaccine.
+vaccination,What should I bring for my child's vaccination?,Please bring the child's vaccination card when visiting for immunization.
+maternity,Do you have maternity services?,"Yes, maternity and gynecology services are available. Please book an appointment with the gynecology department."
+maternity,What are the delivery packages?,Please contact the maternity ward or reception for details about delivery and antenatal care packages.
+maternity,Can I do regular pregnancy check-ups here?,Antenatal check-ups are available. Please book through the gynecology department.
+health_checkup,Do you offer full body check-up?,Preventive health check-up packages are available. Please contact the health check-up desk for package details and pricing.
+health_checkup,What is included in the health package?,Package contents vary. Please check with the health check-up desk for the included tests.
+health_checkup,How do I prepare for a health check-up?,Please book in advance and follow the fasting instructions given by the desk.
+location,Where is the hospital located?,Please update this answer with the hospital's official address.
+location,What is the hospital address?,Please update this answer with the hospital's location details and landmarks.
+location,Is parking available?,Parking facilities are available for patients and visitors. Please confirm details with the reception.
+contact,How can I contact the hospital?,You can contact the hospital reception by phone or email. Replace this sample answer with your hospital's official contact details.
+contact,What is the reception phone number?,Please call the reception desk. Update this answer with the official phone number.
+contact,What is the hospital email ID?,You can email the hospital's official support address. Update this answer with the correct email ID.
+hello,Hello,Hello! Welcome to the Hospital Enquiry Chatbot. How can I help you?
+hello,Hi,"Hi there! I can help with appointments, departments, timings and more. What do you need?"
+hello,Good morning,Hello! How may I assist you today?
+thanks,Thank you,You're welcome! Take care of your health.
+thanks,Thanks a lot,Happy to help! Feel free to ask if you need anything else.
+goodbye,Bye,Goodbye! Stay healthy and take care.
+goodbye,See you later,Thank you for visiting. Wishing you good health!
